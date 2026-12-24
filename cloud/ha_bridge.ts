@@ -27,6 +27,7 @@ import WMHES1738 from './devices/WMHES1738'
 import WMVEL2137 from './devices/WMVEL2137'
 import WMVEF1337F from './devices/WMVEF1337F'
 import WLSI_633_ from './devices/WLSI_633_'
+import WLRIN6323 from './devices/WLRIN6323'
 import Dev_2REFT1DIC4P_U from './devices/2REFT1DIC4P_U'
 import Y_V8_Y___W_B32QEUK from './devices/Y_V8_Y___W.B32QEUK'
 import Y_V8_Y___W_B_2QEUK from './devices/Y_V8_Y___W.B_2QEUK'
@@ -144,6 +145,7 @@ const t2deviceTypes: Record<string, T2Factory> = {
     '1WPD6CMIDR__3': Dev_1WPD6CMIDR__3, // LG WD722RH water purifier
     WFV474PGV, // LG double oven/range
     WLREL6323S, // LG LREL6323S single-oven electric range
+    WLRIN6323: WLRIN6323, // LG LRIN6323YE freestanding induction range - WLSI_633_'s record layout as a working hypothesis, four elements, capture confirmation pending
     D0211, // LG ThinQ dishwasher (deviceType 204), DB365TXS / DBC435TSL.AASQEIS
     RC90U2_WW, // LG RC9DN9029 heat pump dryer (EU), same AABB dialect as the two dryers above but with the 25-byte EU record layout
 
